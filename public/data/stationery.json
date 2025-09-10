@@ -1,0 +1,163 @@
+[
+    {
+      "id": 1,
+      "name": "Ballpoint Pen Set",
+      "price": 5.99,
+      "description": "Pack of smooth-writing ballpoint pens.",
+      "features": ["Blue ink", "Medium tip", "Comfort grip"],
+      "image": "https://images.unsplash.com/photo-1588776814546-ec61a3d8e8c3?w=600"
+    },
+    {
+      "id": 2,
+      "name": "Notebook A5",
+      "price": 3.99,
+      "description": "Compact notebook for everyday notes.",
+      "features": ["A5 size", "100 pages", "Ruled"],
+      "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=600"
+    },
+    {
+      "id": 3,
+      "name": "Sticky Notes",
+      "price": 2.99,
+      "description": "Colorful sticky notes for reminders.",
+      "features": ["100 sheets", "Assorted colors", "Easy peel"],
+      "image": "https://images.unsplash.com/photo-1588776814693-417fa05afd32?w=600"
+    },
+    {
+      "id": 4,
+      "name": "Highlighter Set",
+      "price": 7.49,
+      "description": "Bright fluorescent highlighters in multiple colors.",
+      "features": ["Pack of 6", "Chisel tip", "Quick-dry ink"],
+      "image": "https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?w=600"
+    },
+    {
+      "id": 5,
+      "name": "Pencil Pack",
+      "price": 4.49,
+      "description": "Classic wooden pencils with erasers.",
+      "features": ["Pack of 12", "HB grade", "Pre-sharpened"],
+      "image": "https://images.unsplash.com/photo-1563281904-7c3e80ed1cb1?w=600"
+    },
+    {
+      "id": 6,
+      "name": "Erasers",
+      "price": 1.99,
+      "description": "Soft erasers for clean erasing.",
+      "features": ["Pack of 4", "Non-smudge", "Dust-free"],
+      "image": "https://images.unsplash.com/photo-1596495577886-d920f1fb7238?w=600"
+    },
+    {
+      "id": 7,
+      "name": "Ruler 30cm",
+      "price": 1.49,
+      "description": "Transparent plastic ruler.",
+      "features": ["30cm length", "Metric & Imperial", "Shatter-resistant"],
+      "image": "https://images.unsplash.com/photo-1588776814652-48dbd3aa8b64?w=600"
+    },
+    {
+      "id": 8,
+      "name": "Binder Clips",
+      "price": 2.49,
+      "description": "Durable binder clips for documents.",
+      "features": ["Pack of 12", "Medium size", "Steel material"],
+      "image": "https://images.unsplash.com/photo-1612178537258-29abcaabdca4?w=600"
+    },
+    {
+      "id": 9,
+      "name": "Paper Clips",
+      "price": 1.29,
+      "description": "Standard paper clips for organizing papers.",
+      "features": ["Pack of 100", "Silver coated", "Rust resistant"],
+      "image": "https://images.unsplash.com/photo-1589988216170-4dc65fbb2ae0?w=600"
+    },
+    {
+      "id": 10,
+      "name": "Glue Stick",
+      "price": 2.99,
+      "description": "Easy-to-use glue stick for paper crafts.",
+      "features": ["Pack of 3", "Non-toxic", "Washable"],
+      "image": "https://images.unsplash.com/photo-1608156639585-62b55ce4c5de?w=600"
+    },
+    {
+      "id": 11,
+      "name": "Scissors",
+      "price": 3.49,
+      "description": "Sharp scissors for office and school.",
+      "features": ["8-inch", "Stainless steel blades", "Comfort grip"],
+      "image": "https://images.unsplash.com/photo-1599490659213-1122640d84d8?w=600"
+    },
+    {
+      "id": 12,
+      "name": "Stapler",
+      "price": 6.99,
+      "description": "Durable stapler for heavy-duty use.",
+      "features": ["Includes staples", "Metal body", "Ergonomic design"],
+      "image": "https://images.unsplash.com/photo-1616348465296-9db6466b7403?w=600"
+    },
+    {
+      "id": 13,
+      "name": "Staple Remover",
+      "price": 1.99,
+      "description": "Handy tool for removing staples.",
+      "features": ["Spring design", "Lightweight", "Durable"],
+      "image": "https://images.unsplash.com/photo-1620331311528-4e3dbed1d5d2?w=600"
+    },
+    {
+      "id": 14,
+      "name": "Marker Set",
+      "price": 8.99,
+      "description": "Permanent markers in assorted colors.",
+      "features": ["Pack of 8", "Fine tip", "Quick-dry ink"],
+      "image": "https://images.unsplash.com/photo-1579194819561-fc50f6c1eb6b?w=600"
+    },
+    {
+      "id": 15,
+      "name": "Correction Tape",
+      "price": 2.99,
+      "description": "Convenient correction tape for errors.",
+      "features": ["Pack of 2", "Dry application", "Smooth roll"],
+      "image": "https://images.unsplash.com/photo-1622143896604-fd71db9fee5a?w=600"
+    },
+    {
+      "id": 16,
+      "name": "Drawing Pad",
+      "price": 5.99,
+      "description": "Sketch pad for artists and students.",
+      "features": ["A4 size", "50 sheets", "Acid-free paper"],
+      "image": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=600"
+    },
+    {
+      "id": 17,
+      "name": "Calculator",
+      "price": 12.99,
+      "description": "Basic calculator for office and school use.",
+      "features": ["8-digit display", "Battery powered", "Portable"],
+      "image": "https://images.unsplash.com/photo-1612817159949-7f13eac8f5e4?w=600"
+    },
+    {
+      "id": 18,
+      "name": "Whiteboard Markers",
+      "price": 6.49,
+      "description": "Erasable whiteboard markers.",
+      "features": ["Pack of 4", "Chisel tip", "Low odor ink"],
+      "image": "https://images.unsplash.com/photo-1579194808901-bf56fb9e0f35?w=600"
+    },
+    {
+      "id": 19,
+      "name": "File Folders",
+      "price": 4.99,
+      "description": "Organize your documents in colorful folders.",
+      "features": ["Pack of 10", "A4 size", "Assorted colors"],
+      "image": "https://images.unsplash.com/photo-1588776814635-5a23e67b1d1b?w=600"
+    },
+    {
+      "id": 20,
+      "name": "Desk Organizer",
+      "price": 15.99,
+      "description": "Multi-compartment desk organizer.",
+      "features": ["Durable metal", "Compact size", "Modern design"],
+      "image": "https://images.unsplash.com/photo-1627473088185-6b59ce7955cd?w=600"
+    }
+  ]
+

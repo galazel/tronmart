@@ -1,0 +1,163 @@
+[
+    {
+      "id": 1,
+      "name": "Modern Office Chair",
+      "price": 129.99,
+      "description": "Ergonomic office chair with lumbar support.",
+      "features": ["Adjustable height", "Breathable mesh", "360° swivel"],
+      "image": "https://images.unsplash.com/photo-1588854337221-4fdc4f3a5b89?w=600"
+    },
+    {
+      "id": 2,
+      "name": "Wooden Coffee Table",
+      "price": 199.99,
+      "description": "Minimalist solid wood coffee table for home or office.",
+      "features": ["Solid oak", "Water-resistant finish", "Compact size"],
+      "image": "https://images.unsplash.com/photo-1616627458512-dfef0e06979e?w=600"
+    },
+    {
+      "id": 3,
+      "name": "Bookshelf Organizer",
+      "price": 89.99,
+      "description": "5-tier wooden bookshelf for office and study rooms.",
+      "features": ["Sturdy build", "Easy assembly", "Compact design"],
+      "image": "https://images.unsplash.com/photo-1600210491894-05c0f398a7b5?w=600"
+    },
+    {
+      "id": 4,
+      "name": "Adjustable Standing Desk",
+      "price": 349.99,
+      "description": "Electric height-adjustable desk with memory presets.",
+      "features": ["Dual motors", "Touch controls", "Cable management tray"],
+      "image": "https://images.unsplash.com/photo-1600566753190-17f3a86fcf1d?w=600"
+    },
+    {
+      "id": 5,
+      "name": "Recliner Sofa",
+      "price": 599.99,
+      "description": "Comfortable 3-seater recliner sofa with fabric finish.",
+      "features": ["Adjustable recline", "Cup holders", "Durable fabric"],
+      "image": "https://images.unsplash.com/photo-1582582494700-2fd9e0ee46a6?w=600"
+    },
+    {
+      "id": 6,
+      "name": "Glass Dining Table",
+      "price": 449.99,
+      "description": "Modern glass dining table with chrome legs.",
+      "features": ["Tempered glass", "Seats 6 people", "Scratch resistant"],
+      "image": "https://images.unsplash.com/photo-1615873968403-89c3e0d1e4f0?w=600"
+    },
+    {
+      "id": 7,
+      "name": "Bean Bag Chair",
+      "price": 69.99,
+      "description": "Casual bean bag chair for gaming and relaxation.",
+      "features": ["Soft fabric", "Lightweight", "Washable cover"],
+      "image": "https://images.unsplash.com/photo-1615874959474-587a9c1a63a2?w=600"
+    },
+    {
+      "id": 8,
+      "name": "Nightstand Table",
+      "price": 79.99,
+      "description": "Wooden nightstand with drawers for storage.",
+      "features": ["2 drawers", "Compact design", "Durable wood finish"],
+      "image": "https://images.unsplash.com/photo-1616628198165-0af6a59cf1a4?w=600"
+    },
+    {
+      "id": 9,
+      "name": "Wardrobe Closet",
+      "price": 299.99,
+      "description": "Spacious wardrobe closet with sliding doors.",
+      "features": ["Mirror panel", "Clothes hanger rod", "Adjustable shelves"],
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600"
+    },
+    {
+      "id": 10,
+      "name": "Office Desk Lamp",
+      "price": 39.99,
+      "description": "LED desk lamp with adjustable brightness.",
+      "features": ["USB charging port", "Energy efficient", "Flexible neck"],
+      "image": "https://images.unsplash.com/photo-1583267746741-5c35c1a0d9f9?w=600"
+    },
+    {
+      "id": 11,
+      "name": "Rocking Chair",
+      "price": 159.99,
+      "description": "Classic wooden rocking chair for living rooms.",
+      "features": ["Sturdy wood", "Ergonomic design", "Smooth rocking motion"],
+      "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600"
+    },
+    {
+      "id": 12,
+      "name": "Leather Sofa",
+      "price": 799.99,
+      "description": "Premium leather sofa with cushioned comfort.",
+      "features": ["High-quality leather", "Easy to clean", "Elegant design"],
+      "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600"
+    },
+    {
+      "id": 13,
+      "name": "Folding Table",
+      "price": 59.99,
+      "description": "Portable folding table for home and office use.",
+      "features": ["Lightweight", "Foldable", "Durable steel legs"],
+      "image": "https://images.unsplash.com/photo-1616627458512-dfef0e06979e?w=600"
+    },
+    {
+      "id": 14,
+      "name": "Gaming Chair",
+      "price": 199.99,
+      "description": "High-back gaming chair with ergonomic support.",
+      "features": ["Adjustable armrests", "Lumbar cushion", "Reclining function"],
+      "image": "https://images.unsplash.com/photo-1621939514649-d49c8c9231bb?w=600"
+    },
+    {
+      "id": 15,
+      "name": "Kitchen Stool",
+      "price": 49.99,
+      "description": "Compact wooden stool for kitchens and bars.",
+      "features": ["Stackable", "Lightweight", "Solid wood"],
+      "image": "https://images.unsplash.com/photo-1600573472590-8860d84f6b37?w=600"
+    },
+    {
+      "id": 16,
+      "name": "Storage Cabinet",
+      "price": 249.99,
+      "description": "Multi-purpose cabinet with adjustable shelves.",
+      "features": ["Durable wood", "Lockable doors", "Spacious design"],
+      "image": "https://images.unsplash.com/photo-1621939514649-d49c8c9231bb?w=600"
+    },
+    {
+      "id": 17,
+      "name": "Dining Chairs Set",
+      "price": 199.99,
+      "description": "Set of 4 modern dining chairs with cushion seats.",
+      "features": ["Soft fabric", "Ergonomic design", "Sturdy legs"],
+      "image": "https://images.unsplash.com/photo-1567016544330-09a1c55c1d11?w=600"
+    },
+    {
+      "id": 18,
+      "name": "Shoe Rack",
+      "price": 59.99,
+      "description": "Compact shoe rack with multiple tiers.",
+      "features": ["Holds up to 20 pairs", "Space-saving", "Durable metal frame"],
+      "image": "https://images.unsplash.com/photo-1598300183302-5c86b5a50c2f?w=600"
+    },
+    {
+      "id": 19,
+      "name": "Office Partition",
+      "price": 149.99,
+      "description": "Portable office partition for privacy and focus.",
+      "features": ["Sound dampening", "Lightweight", "Foldable"],
+      "image": "https://images.unsplash.com/photo-1556906781-9a412961c27e?w=600"
+    },
+    {
+      "id": 20,
+      "name": "TV Stand",
+      "price": 179.99,
+      "description": "Modern wooden TV stand with storage cabinets.",
+      "features": ["Fits up to 65-inch TV", "Cable management", "Durable finish"],
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600"
+    }
+
+]

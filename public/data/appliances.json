@@ -1,0 +1,162 @@
+[
+    {
+      "id": 1,
+      "name": "Microwave Oven",
+      "price": 129.99,
+      "description": "Compact microwave oven with multiple cooking modes.",
+      "features": ["700W power", "5 cooking levels", "Timer function"],
+      "image": "https://images.unsplash.com/photo-1586201375754-28184f46bc9d?w=600"
+    },
+    {
+      "id": 2,
+      "name": "Refrigerator",
+      "price": 899.99,
+      "description": "Double-door fridge with energy-saving technology.",
+      "features": ["Frost-free", "Energy Star certified", "300L capacity"],
+      "image": "https://images.unsplash.com/photo-1587049352840-2dc5163f55fd?w=600"
+    },
+    {
+      "id": 3,
+      "name": "Coffee Maker",
+      "price": 79.99,
+      "description": "Brew fresh coffee with ease.",
+      "features": ["Programmable", "12-cup capacity", "Auto shut-off"],
+      "image": "https://images.unsplash.com/photo-1512568400610-62da28bc8a13?w=600"
+    },
+    {
+      "id": 4,
+      "name": "Electric Kettle",
+      "price": 39.99,
+      "description": "Fast-boiling stainless steel electric kettle.",
+      "features": ["1.7L capacity", "Auto shut-off", "360° base"],
+      "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=600"
+    },
+    {
+      "id": 5,
+      "name": "Toaster",
+      "price": 29.99,
+      "description": "Two-slice toaster with browning control.",
+      "features": ["Wide slots", "Crumb tray", "Defrost function"],
+      "image": "https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=600"
+    },
+    {
+      "id": 6,
+      "name": "Air Conditioner",
+      "price": 499.99,
+      "description": "Split-type air conditioner with remote control.",
+      "features": ["1.5 HP", "Energy efficient", "Quiet operation"],
+      "image": "https://images.unsplash.com/photo-1598300187769-0e0c3f3d6a3b?w=600"
+    },
+    {
+      "id": 7,
+      "name": "Washing Machine",
+      "price": 699.99,
+      "description": "Front-load washing machine with multiple wash cycles.",
+      "features": ["7kg capacity", "Quick wash", "Child lock"],
+      "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600"
+    },
+    {
+      "id": 8,
+      "name": "Vacuum Cleaner",
+      "price": 149.99,
+      "description": "Bagless vacuum cleaner with strong suction.",
+      "features": ["Cyclone technology", "HEPA filter", "Lightweight"],
+      "image": "https://images.unsplash.com/photo-1592229505744-bd1d8f3d8d7c?w=600"
+    },
+    {
+      "id": 9,
+      "name": "Ceiling Fan",
+      "price": 89.99,
+      "description": "Energy-efficient ceiling fan with modern design.",
+      "features": ["3 speed modes", "Reversible motor", "Remote control"],
+      "image": "https://images.unsplash.com/photo-1597315394065-5b2a5562a3d5?w=600"
+    },
+    {
+      "id": 10,
+      "name": "Blender",
+      "price": 59.99,
+      "description": "Multi-speed blender for smoothies and sauces.",
+      "features": ["1.5L jar", "Ice crush", "Dishwasher safe"],
+      "image": "https://images.unsplash.com/photo-1622206112540-40c02258c0c5?w=600"
+    },
+    {
+      "id": 11,
+      "name": "Rice Cooker",
+      "price": 49.99,
+      "description": "Automatic rice cooker with keep-warm function.",
+      "features": ["5-cup capacity", "Non-stick pot", "Easy cleaning"],
+      "image": "https://images.unsplash.com/photo-1587034015865-53ec7c89b3e4?w=600"
+    },
+    {
+      "id": 12,
+      "name": "Induction Cooktop",
+      "price": 129.99,
+      "description": "Portable induction cooktop with safety lock.",
+      "features": ["Touch controls", "10 power levels", "Timer"],
+      "image": "https://images.unsplash.com/photo-1622206120905-64ab2d3f7ab9?w=600"
+    },
+    {
+      "id": 13,
+      "name": "Dishwasher",
+      "price": 799.99,
+      "description": "Energy-efficient dishwasher with multiple programs.",
+      "features": ["12 place settings", "Quick wash", "Auto dry"],
+      "image": "https://images.unsplash.com/photo-1621839679692-f64fdf75f1a4?w=600"
+    },
+    {
+      "id": 14,
+      "name": "Heater",
+      "price": 99.99,
+      "description": "Portable electric heater for cold seasons.",
+      "features": ["2 heat settings", "Overheat protection", "Compact design"],
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600"
+    },
+    {
+      "id": 15,
+      "name": "Water Dispenser",
+      "price": 149.99,
+      "description": "Hot and cold water dispenser for office or home.",
+      "features": ["Bottom load", "Child safety lock", "LED indicators"],
+      "image": "https://images.unsplash.com/photo-1616627562217-9c9c35a5ad9d?w=600"
+    },
+    {
+      "id": 16,
+      "name": "Food Processor",
+      "price": 119.99,
+      "description": "Multi-function food processor with attachments.",
+      "features": ["Slicing blade", "Shredding disk", "2L bowl"],
+      "image": "https://images.unsplash.com/photo-1600522268041-99a9f875f4c8?w=600"
+    },
+    {
+      "id": 17,
+      "name": "Iron",
+      "price": 39.99,
+      "description": "Steam iron for wrinkle-free clothes.",
+      "features": ["Non-stick soleplate", "Variable steam", "Auto shut-off"],
+      "image": "https://images.unsplash.com/photo-1589739907158-5a4f94e70a93?w=600"
+    },
+    {
+      "id": 18,
+      "name": "Juicer",
+      "price": 79.99,
+      "description": "Centrifugal juicer for fresh juices.",
+      "features": ["700W motor", "Large chute", "Easy cleaning"],
+      "image": "https://images.unsplash.com/photo-1602526217631-ec8d6ce8593a?w=600"
+    },
+    {
+      "id": 19,
+      "name": "Humidifier",
+      "price": 54.99,
+      "description": "Ultrasonic humidifier for better air quality.",
+      "features": ["Quiet operation", "Night light", "2L tank"],
+      "image": "https://images.unsplash.com/photo-1595791341446-1f0c2df51e74?w=600"
+    },
+    {
+      "id": 20,
+      "name": "Air Purifier",
+      "price": 199.99,
+      "description": "HEPA air purifier for clean and fresh air.",
+      "features": ["HEPA filter", "3 fan speeds", "Timer mode"],
+      "image": "https://images.unsplash.com/photo-1604328698692-1d2b36e4db69?w=600"
+    }
+  ]

@@ -1,0 +1,162 @@
+[
+    {
+      "id": 1,
+      "name": "Casual T-Shirt",
+      "price": 19.99,
+      "description": "Soft cotton T-shirt for everyday wear.",
+      "features": ["100% cotton", "Breathable fabric", "Machine washable"],
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"
+    },
+    {
+      "id": 2,
+      "name": "Denim Jeans",
+      "price": 49.99,
+      "description": "Classic straight-fit denim jeans.",
+      "features": ["Durable material", "Multiple pockets", "Comfort fit"],
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600"
+    },
+    {
+      "id": 3,
+      "name": "Formal Shirt",
+      "price": 39.99,
+      "description": "Slim-fit formal shirt for office wear.",
+      "features": ["Wrinkle-free", "Button-down collar", "Lightweight fabric"],
+      "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600"
+    },
+    {
+      "id": 4,
+      "name": "Hoodie",
+      "price": 59.99,
+      "description": "Comfortable hoodie with adjustable drawstring.",
+      "features": ["Fleece lining", "Kangaroo pocket", "Unisex design"],
+      "image": "https://images.unsplash.com/photo-1542060748-10c28b62716a?w=600"
+    },
+    {
+      "id": 5,
+      "name": "Summer Dress",
+      "price": 69.99,
+      "description": "Light and breezy floral summer dress.",
+      "features": ["Sleeveless", "A-line fit", "Soft fabric"],
+      "image": "https://images.unsplash.com/photo-1520975918318-3f1a5f38d06d?w=600"
+    },
+    {
+      "id": 6,
+      "name": "Blazer",
+      "price": 119.99,
+      "description": "Tailored blazer for formal occasions.",
+      "features": ["Slim fit", "Single-breasted", "High-quality fabric"],
+      "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600"
+    },
+    {
+      "id": 7,
+      "name": "Sneakers",
+      "price": 89.99,
+      "description": "Trendy sneakers for casual outfits.",
+      "features": ["Breathable mesh", "Rubber sole", "Lightweight"],
+      "image": "https://images.unsplash.com/photo-1528701800489-20be9c7e6b36?w=600"
+    },
+    {
+      "id": 8,
+      "name": "Leather Jacket",
+      "price": 199.99,
+      "description": "Classic leather jacket with zipper details.",
+      "features": ["100% leather", "Water-resistant", "Durable build"],
+      "image": "https://images.unsplash.com/photo-1602810318383-e333c1a9c9c9?w=600"
+    },
+    {
+      "id": 9,
+      "name": "Sweater",
+      "price": 69.99,
+      "description": "Cozy knitted sweater for winter wear.",
+      "features": ["Wool blend", "Crew neck", "Soft texture"],
+      "image": "https://images.unsplash.com/photo-1617137968427-85924e7f61c2?w=600"
+    },
+    {
+      "id": 10,
+      "name": "Polo Shirt",
+      "price": 34.99,
+      "description": "Classic polo shirt with collar and buttons.",
+      "features": ["Breathable cotton", "Slim fit", "Machine washable"],
+      "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600"
+    },
+    {
+      "id": 11,
+      "name": "Skirt",
+      "price": 49.99,
+      "description": "A-line skirt for semi-formal occasions.",
+      "features": ["Knee-length", "Zipper closure", "Light fabric"],
+      "image": "https://images.unsplash.com/photo-1551615596-ef5fe247e8f4?w=600"
+    },
+    {
+      "id": 12,
+      "name": "Shorts",
+      "price": 29.99,
+      "description": "Casual shorts for hot days.",
+      "features": ["Elastic waist", "Lightweight material", "Multiple pockets"],
+      "image": "https://images.unsplash.com/photo-1520975869010-5cbf9a1c70d0?w=600"
+    },
+    {
+      "id": 13,
+      "name": "Tracksuit",
+      "price": 99.99,
+      "description": "Sporty tracksuit for workouts and casual wear.",
+      "features": ["Breathable fabric", "Stretch fit", "Zipper jacket"],
+      "image": "https://images.unsplash.com/photo-1598986646512-d2f2f0e9c5f7?w=600"
+    },
+    {
+      "id": 14,
+      "name": "Cap",
+      "price": 19.99,
+      "description": "Adjustable baseball cap with breathable fabric.",
+      "features": ["One size fits all", "Lightweight", "Durable material"],
+      "image": "https://images.unsplash.com/photo-1617136621876-1e3d1c3a3d8c?w=600"
+    },
+    {
+      "id": 15,
+      "name": "Socks",
+      "price": 9.99,
+      "description": "Comfortable cotton socks pack of 3.",
+      "features": ["Stretchable", "Soft material", "Breathable"],
+      "image": "https://images.unsplash.com/photo-1602810318300-8f8c7eaf8a4d?w=600"
+    },
+    {
+      "id": 16,
+      "name": "Scarf",
+      "price": 24.99,
+      "description": "Warm wool scarf for winter.",
+      "features": ["Soft texture", "Lightweight", "Durable material"],
+      "image": "https://images.unsplash.com/photo-1520975452116-d3cb29b5b08d?w=600"
+    },
+    {
+      "id": 17,
+      "name": "Gloves",
+      "price": 29.99,
+      "description": "Stylish gloves to keep your hands warm.",
+      "features": ["Leather material", "Comfort fit", "Durable design"],
+      "image": "https://images.unsplash.com/photo-1589927986089-35812388d1d2?w=600"
+    },
+    {
+      "id": 18,
+      "name": "Suit",
+      "price": 299.99,
+      "description": "Formal suit for special occasions.",
+      "features": ["Slim fit", "High-quality fabric", "Two-piece set"],
+      "image": "https://images.unsplash.com/photo-1620799140380-985e5d6a34dd?w=600"
+    },
+    {
+      "id": 19,
+      "name": "Jumpsuit",
+      "price": 89.99,
+      "description": "Trendy jumpsuit for casual outings.",
+      "features": ["Comfort fit", "One-piece design", "Breathable fabric"],
+      "image": "https://images.unsplash.com/photo-1520975918318-3f1a5f38d06d?w=600"
+    },
+    {
+      "id": 20,
+      "name": "Winter Coat",
+      "price": 249.99,
+      "description": "Thick insulated coat for winter weather.",
+      "features": ["Waterproof", "Windproof", "Multiple pockets"],
+      "image": "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?w=600"
+    }
+  ]

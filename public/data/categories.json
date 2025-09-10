@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Furniture",
+    "description": "Chairs, tables, desks, and other essential furniture items.",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=1170&auto=format&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "Electronics",
+    "description": "Devices like computers, monitors, and printers.",
+    "image": "https://plus.unsplash.com/premium_photo-1681816189240-9437a3a017fb?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Stationery",
+    "description": "Pens, notebooks, sticky notes, and other office supplies.",
+    "image": "https://plus.unsplash.com/premium_photo-1685287730155-67d1c3740c7b?q=80&w=1170&auto=format&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Appliances",
+    "description": "Coffee makers, fans, lamps, and other useful appliances.",
+    "image": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?q=80&w=1205&auto=format&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Clothes",
+    "description": "Everyday wear including shirts, pants, and dresses.",
+    "image": "https://images.unsplash.com/photo-1740710748146-a15d840d6f40?q=80&w=798&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  }
+]

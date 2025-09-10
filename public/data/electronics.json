@@ -1,0 +1,163 @@
+[
+    {
+      "id": 1,
+      "name": "Smartphone X12",
+      "price": 699.99,
+      "description": "High-performance smartphone with AMOLED display.",
+      "features": ["6.5-inch AMOLED", "128GB storage", "Triple camera"],
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+    },
+    {
+      "id": 2,
+      "name": "Laptop Pro 15",
+      "price": 1299.99,
+      "description": "Powerful laptop designed for professionals.",
+      "features": ["15-inch Retina display", "512GB SSD", "16GB RAM"],
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600"
+    },
+    {
+      "id": 3,
+      "name": "Wireless Earbuds",
+      "price": 149.99,
+      "description": "Noise-cancelling wireless earbuds with charging case.",
+      "features": ["Bluetooth 5.0", "24h battery", "Water resistant"],
+      "image": "https://images.unsplash.com/photo-1585386959984-a41552231693?w=600"
+    },
+    {
+      "id": 4,
+      "name": "4K Smart TV",
+      "price": 899.99,
+      "description": "65-inch 4K UHD Smart TV with HDR support.",
+      "features": ["4K UHD", "HDR10+", "Built-in apps"],
+      "image": "https://images.unsplash.com/photo-1601944177325-f8867652837f?w=600"
+    },
+    {
+      "id": 5,
+      "name": "Bluetooth Speaker",
+      "price": 79.99,
+      "description": "Portable Bluetooth speaker with deep bass.",
+      "features": ["10h battery", "Waterproof", "360° sound"],
+      "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600"
+    },
+    {
+      "id": 6,
+      "name": "DSLR Camera",
+      "price": 1099.99,
+      "description": "Professional DSLR camera with 24MP sensor.",
+      "features": ["24MP", "4K video", "Interchangeable lenses"],
+      "image": "https://images.unsplash.com/photo-1519183071298-a2962be90b8e?w=600"
+    },
+    {
+      "id": 7,
+      "name": "Gaming Console",
+      "price": 499.99,
+      "description": "Next-gen gaming console with immersive graphics.",
+      "features": ["8K support", "Ray tracing", "500GB SSD"],
+      "image": "https://images.unsplash.com/photo-1617957741643-0b47a7a4f1f2?w=600"
+    },
+    {
+      "id": 8,
+      "name": "Smartwatch Pro",
+      "price": 249.99,
+      "description": "Fitness-focused smartwatch with health tracking.",
+      "features": ["Heart rate monitor", "GPS", "Waterproof"],
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+    },
+    {
+      "id": 9,
+      "name": "Tablet Max 11",
+      "price": 399.99,
+      "description": "Lightweight tablet with stylus support.",
+      "features": ["11-inch display", "64GB storage", "Pencil compatible"],
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600"
+    },
+    {
+      "id": 10,
+      "name": "Drone Camera",
+      "price": 799.99,
+      "description": "4K drone camera with GPS stabilization.",
+      "features": ["4K video", "Long flight time", "Foldable design"],
+      "image": "https://images.unsplash.com/photo-1508610048659-a06b669e9ab5?w=600"
+    },
+    {
+      "id": 11,
+      "name": "Wireless Keyboard",
+      "price": 59.99,
+      "description": "Slim wireless keyboard with quiet keys.",
+      "features": ["Bluetooth", "Rechargeable", "Slim design"],
+      "image": "https://images.unsplash.com/photo-1587825140708-59d1f28f7f19?w=600"
+    },
+    {
+      "id": 12,
+      "name": "Wireless Mouse",
+      "price": 39.99,
+      "description": "Ergonomic wireless mouse with silent clicks.",
+      "features": ["2.4GHz wireless", "Rechargeable", "Portable"],
+      "image": "https://images.unsplash.com/photo-1587829741301-1b81f1d6e0c1?w=600"
+    },
+    {
+      "id": 13,
+      "name": "Portable Projector",
+      "price": 299.99,
+      "description": "Mini projector for home cinema experience.",
+      "features": ["1080p", "Built-in speaker", "Portable design"],
+      "image": "https://images.unsplash.com/photo-1598032895095-cd1f9f07a9a8?w=600"
+    },
+    {
+      "id": 14,
+      "name": "Smart Home Hub",
+      "price": 129.99,
+      "description": "Control all your smart devices from one hub.",
+      "features": ["Voice assistant", "Multi-device control", "Wi-Fi enabled"],
+      "image": "https://images.unsplash.com/photo-1612817159949-195b5f76a4fd?w=600"
+    },
+    {
+      "id": 15,
+      "name": "External SSD",
+      "price": 149.99,
+      "description": "Portable SSD for high-speed data transfer.",
+      "features": ["1TB storage", "USB-C", "Shock resistant"],
+      "image": "https://images.unsplash.com/photo-1625772452851-1f0f69cf0a1d?w=600"
+    },
+    {
+      "id": 16,
+      "name": "Noise-Canceling Headphones",
+      "price": 199.99,
+      "description": "Over-ear headphones with active noise cancellation.",
+      "features": ["ANC", "30h battery", "Comfortable fit"],
+      "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=600"
+    },
+    {
+      "id": 17,
+      "name": "Smart Refrigerator",
+      "price": 1799.99,
+      "description": "Wi-Fi enabled fridge with smart screen.",
+      "features": ["Touch screen", "Voice control", "Energy efficient"],
+      "image": "https://images.unsplash.com/photo-1587049352840-2dc5163f55fd?w=600"
+    },
+    {
+      "id": 18,
+      "name": "Portable Charger",
+      "price": 49.99,
+      "description": "10,000mAh power bank with fast charging.",
+      "features": ["USB-C PD", "Slim design", "Dual output"],
+      "image": "https://images.unsplash.com/photo-1612817159949-7f13eac8f5e4?w=600"
+    },
+    {
+      "id": 19,
+      "name": "Home Security Camera",
+      "price": 129.99,
+      "description": "Smart Wi-Fi security camera with night vision.",
+      "features": ["1080p", "Motion detection", "Two-way audio"],
+      "image": "https://images.unsplash.com/photo-1589810264340-ef5f5c6471e3?w=600"
+    },
+    {
+      "id": 20,
+      "name": "VR Headset",
+      "price": 399.99,
+      "description": "Virtual reality headset for immersive gaming.",
+      "features": ["4K display", "Wide FOV", "Comfortable straps"],
+      "image": "https://images.unsplash.com/photo-1611162616305-c69b3fa7f72e?w=600"
+    }
+  ]
+
